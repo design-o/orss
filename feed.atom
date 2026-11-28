@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-28T14:40:44.058Z</updated>
+    <updated>2026-11-28T23:02:45.458Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -647,16 +647,6 @@ A short history of trans-Tasman competition first appeared on Orienteering New Z
 JWOC 2029 Board Applications | Close Fri 20 Nov first appeared on Orienteering New Zealand.]]></summary>
         <author>
             <name>Christo Peters</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Headtorches On: 2026/27 Night Orienteering]]></title>
-        <id>https://www.scottish-orienteering.org/?p=58163</id>
-        <link href="https://www.scottish-orienteering.org/news/headtorches-on-2026-27-night-orienteering/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=headtorches-on-2026-27-night-orienteering"/>
-        <updated>2026-10-29T14:40:51.000Z</updated>
-        <summary type="html"><![CDATA[As the clocks go back and the dark evenings draw in, look out your headtorch as night orienteering season is […]]]></summary>
-        <author>
-            <name>heidi</name>
         </author>
     </entry>
     <entry>
