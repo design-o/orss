@@ -2,10 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-30T04:52:57.499Z</updated>
+    <updated>2026-11-30T17:39:19.916Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Yearn for Larne]]></title>
+        <id>https://www.niorienteering.org.uk/?p=7865</id>
+        <link href="https://www.niorienteering.org.uk/yearn-for-larne/"/>
+        <updated>2026-11-30T16:56:25.000Z</updated>
+        <summary type="html"><![CDATA[Entries for the final NI event close this evening  Monday 30 November at 23. Don’t miss out the final NI Urban League race of 2026 at Larne on Saturday 5 December. Come and experience urban racing on a map you’ve never run on before. All...
+The post Yearn for Larne appeared first on NI Orienteering Association.]]></summary>
+        <author>
+            <name>NIOA Secretary</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Job Opportunity: Scottish Orienteering Mapping Officer]]></title>
+        <id>https://www.scottish-orienteering.org/?p=58404</id>
+        <link href="https://www.scottish-orienteering.org/news/job-opportunity-scottish-orienteering-mapping-officer/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=job-opportunity-scottish-orienteering-mapping-officer"/>
+        <updated>2026-11-30T16:04:56.000Z</updated>
+        <summary type="html"><![CDATA[Have you heard we raised funding to appoint a Mapping Officer in a part time position? The aims of the […]]]></summary>
+        <author>
+            <name>nikkihoward</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Successful funding bids finds SOA seeking Mapping Officer]]></title>
+        <id>https://www.scottish-orienteering.org/?p=58400</id>
+        <link href="https://www.scottish-orienteering.org/news/successful-funding-bids-finds-soa-seeking-mapping-officer/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=successful-funding-bids-finds-soa-seeking-mapping-officer"/>
+        <updated>2026-11-30T13:16:48.000Z</updated>
+        <summary type="html"><![CDATA[Following a successful bid for funding from sportscotland’s Growth and Innovation fund, Scottish Orienteering has received funding to support the […]]]></summary>
+        <author>
+            <name>nikkihoward</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2027 Schedule Posted | Northeast Ohio Orienteering]]></title>
         <id>https://neooc.com/?p=51647</id>

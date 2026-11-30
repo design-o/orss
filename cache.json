@@ -425,6 +425,26 @@
       "siteUrl": "https://www.scottish-orienteering.org",
       "articles": [
         {
+          "id": "https://www.scottish-orienteering.org/?p=58404",
+          "author": "nikkihoward",
+          "description": "Have you heard we raised funding to appoint a Mapping Officer in a part time position? The aims of the […]",
+          "link": "https://www.scottish-orienteering.org/news/job-opportunity-scottish-orienteering-mapping-officer/?utm_source=rss&utm_medium=rss&utm_campaign=job-opportunity-scottish-orienteering-mapping-officer",
+          "publishedOn": "2026-11-30T16:04:56.000Z",
+          "wordCount": 1923,
+          "title": "Job Opportunity: Scottish Orienteering Mapping Officer",
+          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/Opportunity-2-1.png"
+        },
+        {
+          "id": "https://www.scottish-orienteering.org/?p=58400",
+          "author": "nikkihoward",
+          "description": "Following a successful bid for funding from sportscotland’s Growth and Innovation fund, Scottish Orienteering has received funding to support the […]",
+          "link": "https://www.scottish-orienteering.org/news/successful-funding-bids-finds-soa-seeking-mapping-officer/?utm_source=rss&utm_medium=rss&utm_campaign=successful-funding-bids-finds-soa-seeking-mapping-officer",
+          "publishedOn": "2026-11-30T13:16:48.000Z",
+          "wordCount": 2005,
+          "title": "Successful funding bids finds SOA seeking Mapping Officer",
+          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/Opportunity-2-1.png"
+        },
+        {
           "id": "https://www.scottish-orienteering.org/?p=58380",
           "author": "heidi",
           "description": "Forth Valley Orienteers (FVO)  is one of the larger clubs in Scotland with over 300 members. Central to the club […]",
@@ -551,6 +571,16 @@
       "feedUrl": "https://niorienteering.org.uk/feed",
       "siteUrl": "https://www.niorienteering.org.uk/",
       "articles": [
+        {
+          "id": "https://www.niorienteering.org.uk/?p=7865",
+          "author": "NIOA Secretary",
+          "description": "Entries for the final NI event close this evening  Monday 30 November at 23. Don’t miss out the final NI Urban League race of 2026 at Larne on Saturday 5 December. Come and experience urban racing on a map you’ve never run on before. All...\nThe post Yearn for Larne appeared first on NI Orienteering Association.",
+          "link": "https://www.niorienteering.org.uk/yearn-for-larne/",
+          "publishedOn": "2026-11-30T16:56:25.000Z",
+          "wordCount": 4343,
+          "title": "Yearn for Larne",
+          "imageUrl": "https://www.niorienteering.org.uk/wp-content/uploads/2026/11/Larne-Urban.jpg"
+        },
         {
           "id": "https://www.niorienteering.org.uk/?p=7863",
           "author": "NIOA Secretary",
