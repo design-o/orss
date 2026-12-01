@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-30T17:39:19.916Z</updated>
+    <updated>2026-12-01T08:00:23.310Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -151,6 +151,15 @@ Apply for a Team Leaders Position at 2027 International Elite Championships firs
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Vic Weekly Training – December 6, Valley Picnic Ground, You Yangs]]></title>
+        <id>https://www.vicorienteering.asn.au/?p=16095</id>
+        <link href="https://www.vicorienteering.asn.au/vic-weekly-training-december-6-valley-picnic-ground-you-yangs/"/>
+        <updated>2026-11-20T04:46:31.000Z</updated>
+        <author>
+            <name>Debbie Dodd</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[NI Colour Series and Night Champs Report 🏆]]></title>
         <id>https://www.niorienteering.org.uk/?p=7844</id>
         <link href="https://www.niorienteering.org.uk/ni-colour-series-and-night-champs-report-%f0%9f%8f%86/"/>
@@ -159,6 +168,15 @@ Apply for a Team Leaders Position at 2027 International Elite Championships firs
 The post NI Colour Series and Night Champs Report 🏆 appeared first on NI Orienteering Association.]]></summary>
         <author>
             <name>Richard Gamble</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Orienteering Victoria 2027 Calendar]]></title>
+        <id>https://www.vicorienteering.asn.au/?p=16100</id>
+        <link href="https://www.vicorienteering.asn.au/orienteering-victoria-2027-calendar/"/>
+        <updated>2026-11-18T04:54:09.000Z</updated>
+        <author>
+            <name>Debbie Dodd</name>
         </author>
     </entry>
     <entry>
