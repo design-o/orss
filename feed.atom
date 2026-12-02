@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-01T08:00:23.310Z</updated>
+    <updated>2026-12-02T09:38:27.323Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Scottish Student Championships Report]]></title>
+        <id>https://www.scottish-orienteering.org/?p=58415</id>
+        <link href="https://www.scottish-orienteering.org/news/scottish-student-championships-report/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=scottish-student-championships-report"/>
+        <updated>2026-12-01T12:42:25.000Z</updated>
+        <summary type="html"><![CDATA[Edinburgh University Orienteering Club are the Scottish Student Champions once again after scoring maximum points in Stirling this weekend. The […]]]></summary>
+        <author>
+            <name>hollystodgell</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Yearn for Larne]]></title>
         <id>https://www.niorienteering.org.uk/?p=7865</id>
@@ -477,36 +487,6 @@ The post So much on in November! appeared first on NI Orienteering Association.]
         <summary type="html"><![CDATA[Saturday 23rd January 2027 at 11.00am Entries will open at 12:01 (noon) 26th December and are expected to sell out within an hour. 45th edition. [...]]]></summary>
         <author>
             <name>Steve Clelland</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wandsworth Common Night-O, Tuesday 24th November]]></title>
-        <id>https://slow.org.uk/?p=26136</id>
-        <link href="https://slow.org.uk/events/wandsworth-night-o-nov26/"/>
-        <updated>2026-11-02T19:50:36.000Z</updated>
-        <summary type="html"><![CDATA[The second race of South London Orienteers’ 2026-2027 Night series takes place on Wandsworth Common, south-west London, on Tuesday 24th November 2026. Race Centre The race will [...]]]></summary>
-        <author>
-            <name>Steve Clelland</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Twilight Summer Sprints in Macedon Ranges, Wednesday Evenings From November 11]]></title>
-        <id>https://www.vicorienteering.asn.au/?p=16059</id>
-        <link href="https://www.vicorienteering.asn.au/twilight-summer-sprints-in-macedon-ranges-wednesday-evenings-from-november-11/"/>
-        <updated>2026-11-02T05:40:23.000Z</updated>
-        <author>
-            <name>Debbie Dodd</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Celebrating 50 Years of Orienteering in Wellington]]></title>
-        <id>https://www.orienteering.org.nz/?p=66815</id>
-        <link href="https://www.orienteering.org.nz/uncategorized/celebrating-50-years-of-orienteering-in-wellington/"/>
-        <updated>2026-11-02T04:21:54.000Z</updated>
-        <summary type="html"><![CDATA[Wellington Secretary talks to Radio New Zealand host Jessie Mulligan about Orienteering and Wellington’s 50th Birthday celebrations. Hear the interview here
-Celebrating 50 Years of Orienteering in Wellington first appeared on Orienteering New Zealand.]]></summary>
-        <author>
-            <name>Christo Peters</name>
         </author>
     </entry>
     <entry>

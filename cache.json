@@ -268,16 +268,6 @@
           "wordCount": 1166,
           "title": "Summer Shorts and Sprints Race 5, Waverley Stadium, Sunday 15 November",
           "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
-        },
-        {
-          "id": "https://www.vicorienteering.asn.au/?p=16059",
-          "author": "Debbie Dodd",
-          "description": "",
-          "link": "https://www.vicorienteering.asn.au/twilight-summer-sprints-in-macedon-ranges-wednesday-evenings-from-november-11/",
-          "publishedOn": "2026-11-02T05:40:23.000Z",
-          "wordCount": 1159,
-          "title": "Twilight Summer Sprints in Macedon Ranges, Wednesday Evenings From November 11",
-          "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
         }
       ]
     },
@@ -372,16 +362,6 @@
           "wordCount": 2410,
           "title": "Box Hill Fell Race 2027",
           "imageUrl": "https://slow.org.uk/wordpress/wp-content/uploads/files/Box_hill_2026_woods.jpg"
-        },
-        {
-          "id": "https://slow.org.uk/?p=26136",
-          "author": "Steve Clelland",
-          "description": "The second race of South London Orienteers’ 2026-2027 Night series takes place on Wandsworth Common, south-west London, on Tuesday 24th November 2026. Race Centre The race will [...]",
-          "link": "https://slow.org.uk/events/wandsworth-night-o-nov26/",
-          "publishedOn": "2026-11-02T19:50:36.000Z",
-          "wordCount": 2371,
-          "title": "Wandsworth Common Night-O, Tuesday 24th November",
-          "imageUrl": "https://slow.org.uk/wordpress/wp-content/uploads/racereports/wandsworth-results-nov2024/files/Wandsworth_night1.jpg"
         }
       ]
     },
@@ -389,18 +369,7 @@
       "title": "Orienteering New Zealand",
       "feedUrl": "https://www.orienteering.org.nz/feed",
       "siteUrl": "https://www.orienteering.org.nz",
-      "articles": [
-        {
-          "id": "https://www.orienteering.org.nz/?p=66815",
-          "author": "Christo Peters",
-          "description": "Wellington Secretary talks to Radio New Zealand host Jessie Mulligan about Orienteering and Wellington’s 50th Birthday celebrations. Hear the interview here\nCelebrating 50 Years of Orienteering in Wellington first appeared on Orienteering New Zealand.",
-          "link": "https://www.orienteering.org.nz/uncategorized/celebrating-50-years-of-orienteering-in-wellington/",
-          "publishedOn": "2026-11-02T04:21:54.000Z",
-          "wordCount": 2175,
-          "title": "Celebrating 50 Years of Orienteering in Wellington",
-          "imageUrl": "https://www.orienteering.org.nz/wp-content/uploads/2026/11/Screenshot-749.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "O-Blog – Northeastern Ohio Orienteering Club",
@@ -444,6 +413,16 @@
       "feedUrl": "https://scottish-orienteering.org/feed",
       "siteUrl": "https://www.scottish-orienteering.org",
       "articles": [
+        {
+          "id": "https://www.scottish-orienteering.org/?p=58415",
+          "author": "hollystodgell",
+          "description": "Edinburgh University Orienteering Club are the Scottish Student Champions once again after scoring maximum points in Stirling this weekend. The […]",
+          "link": "https://www.scottish-orienteering.org/news/scottish-student-championships-report/?utm_source=rss&utm_medium=rss&utm_campaign=scottish-student-championships-report",
+          "publishedOn": "2026-12-01T12:42:25.000Z",
+          "wordCount": 2563,
+          "title": "Scottish Student Championships Report",
+          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/12/IMG-20261130-WA0035-edited-1024x500.jpg"
+        },
         {
           "id": "https://www.scottish-orienteering.org/?p=58404",
           "author": "nikkihoward",
