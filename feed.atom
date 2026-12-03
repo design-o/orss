@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-02T09:38:27.323Z</updated>
+    <updated>2026-12-03T14:00:53.887Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[National MTBO Team Coach Position]]></title>
+        <id>https://orienteering.asn.au/?p=17510</id>
+        <link href="https://orienteering.asn.au/national-mtbo-team-coach-position/"/>
+        <updated>2026-12-03T03:16:19.000Z</updated>
+        <summary type="html"><![CDATA[Orienteering Australia is seeking to fill the new role of National MTBO Team Coach for 2027, involving attendance at WMTBOC 2027 from 10-16 June in Latvia.
+The post National MTBO Team Coach Position first appeared on Orienteering Australia.]]></summary>
+        <author>
+            <name>Elizabeth L</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Australian Orienteer: Summer (December) Edition Now Online]]></title>
+        <id>https://orienteering.asn.au/?p=17504</id>
+        <link href="https://orienteering.asn.au/the-australian-orienteer-summer-december-edition-now-online/"/>
+        <updated>2026-12-03T02:42:12.000Z</updated>
+        <summary type="html"><![CDATA[The Summer Edition of The Australian Orienteer is now online.
+The post The Australian Orienteer: Summer (December) Edition Now Online first appeared on Orienteering Australia.]]></summary>
+        <author>
+            <name>Elizabeth L</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Young Orienteer of the Year 2026]]></title>
+        <id>https://www.scottish-orienteering.org/?p=58420</id>
+        <link href="https://www.scottish-orienteering.org/news/young-orienteering-of-the-year-2026/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=young-orienteering-of-the-year-2026"/>
+        <updated>2026-12-02T12:47:17.000Z</updated>
+        <summary type="html"><![CDATA[The future seems bright when we see the fantastic work of our young orienteers. Congratulations to Calum Robertson from ESOC […]]]></summary>
+        <author>
+            <name>judybell</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Scottish Student Championships Report]]></title>
         <id>https://www.scottish-orienteering.org/?p=58415</id>
@@ -178,6 +210,15 @@ Apply for a Team Leaders Position at 2027 International Elite Championships firs
 The post NI Colour Series and Night Champs Report 🏆 appeared first on NI Orienteering Association.]]></summary>
         <author>
             <name>Richard Gamble</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Twilight Summer Sprints in Macedon Ranges, Wednesday Evenings in December]]></title>
+        <id>https://www.vicorienteering.asn.au/?p=16059</id>
+        <link href="https://www.vicorienteering.asn.au/twilight-summer-sprints-in-macedon-ranges-wednesday-evenings-from-november-11/"/>
+        <updated>2026-11-19T05:40:23.000Z</updated>
+        <author>
+            <name>Debbie Dodd</name>
         </author>
     </entry>
     <entry>
@@ -446,47 +487,6 @@ Summer Shorts and Sprints Race 5, Waverley Stadium, Sunday 15 November first app
         <summary type="html"><![CDATA[At the Interarea weekend the first winners of the Junior Volunteer Awards were announced. Listening to feedback from last years […]]]></summary>
         <author>
             <name>heidi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wimbledon Common Night-O Results]]></title>
-        <id>https://slow.org.uk/?p=26149</id>
-        <link href="https://slow.org.uk/racereports/wimbledon-night-o-results-nov26/"/>
-        <updated>2026-11-03T22:58:12.000Z</updated>
-        <summary type="html"><![CDATA[Results – pdf SPORTident – Live results WinSplits Routegadget – draw your route!]]></summary>
-        <author>
-            <name>Steve Clelland</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[So much on in November!]]></title>
-        <id>https://www.niorienteering.org.uk/?p=7777</id>
-        <link href="https://www.niorienteering.org.uk/so-much-on-in-november/"/>
-        <updated>2026-11-03T19:00:29.000Z</updated>
-        <summary type="html"><![CDATA[There is so much happening in November that it should be renamed O-vember! So you don’t miss out on what is going on – here is a list of all the event entry deadlines. Hover and click on the links for more details and to...
-The post So much on in November! appeared first on NI Orienteering Association.]]></summary>
-        <author>
-            <name>Richard Gamble</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[November Community Conversation: Coaching]]></title>
-        <id>https://www.scottish-orienteering.org/?p=58195</id>
-        <link href="https://www.scottish-orienteering.org/news/november-community-conversation-coaching/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=november-community-conversation-coaching"/>
-        <updated>2026-11-03T16:35:37.000Z</updated>
-        <summary type="html"><![CDATA[Thanks to our members from across Scotland who joined us on Monday evening for the final community conversation in the […]]]></summary>
-        <author>
-            <name>judybell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Box Hill Fell Race 2027]]></title>
-        <id>https://slow.org.uk/?p=26145</id>
-        <link href="https://slow.org.uk/events/box-hill-fell-2027/"/>
-        <updated>2026-11-02T21:40:01.000Z</updated>
-        <summary type="html"><![CDATA[Saturday 23rd January 2027 at 11.00am Entries will open at 12:01 (noon) 26th December and are expected to sell out within an hour. 45th edition. [...]]]></summary>
-        <author>
-            <name>Steve Clelland</name>
         </author>
     </entry>
     <entry>

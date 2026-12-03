@@ -210,6 +210,16 @@
           "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
         },
         {
+          "id": "https://www.vicorienteering.asn.au/?p=16059",
+          "author": "Debbie Dodd",
+          "description": "",
+          "link": "https://www.vicorienteering.asn.au/twilight-summer-sprints-in-macedon-ranges-wednesday-evenings-from-november-11/",
+          "publishedOn": "2026-11-19T05:40:23.000Z",
+          "wordCount": 1234,
+          "title": "Twilight Summer Sprints in Macedon Ranges, Wednesday Evenings in December",
+          "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
+        },
+        {
           "id": "https://www.vicorienteering.asn.au/?p=16100",
           "author": "Debbie Dodd",
           "description": "",
@@ -342,26 +352,6 @@
           "wordCount": 1749,
           "title": "Kennington Street-O results",
           "imageUrl": "https://slow.org.uk/wordpress/wp-content/uploads/files/PXL_20261110_182507451-scaled.jpg"
-        },
-        {
-          "id": "https://slow.org.uk/?p=26149",
-          "author": "Steve Clelland",
-          "description": "Results – pdf SPORTident – Live results WinSplits Routegadget – draw your route!",
-          "link": "https://slow.org.uk/racereports/wimbledon-night-o-results-nov26/",
-          "publishedOn": "2026-11-03T22:58:12.000Z",
-          "wordCount": 1722,
-          "title": "Wimbledon Common Night-O Results",
-          "imageUrl": "https://slow.org.uk/wordpress/wp-content/uploads/files/Wim_night_Nov_01.jpg"
-        },
-        {
-          "id": "https://slow.org.uk/?p=26145",
-          "author": "Steve Clelland",
-          "description": "Saturday 23rd January 2027 at 11.00am Entries will open at 12:01 (noon) 26th December and are expected to sell out within an hour. 45th edition. [...]",
-          "link": "https://slow.org.uk/events/box-hill-fell-2027/",
-          "publishedOn": "2026-11-02T21:40:01.000Z",
-          "wordCount": 2410,
-          "title": "Box Hill Fell Race 2027",
-          "imageUrl": "https://slow.org.uk/wordpress/wp-content/uploads/files/Box_hill_2026_woods.jpg"
         }
       ]
     },
@@ -413,6 +403,16 @@
       "feedUrl": "https://scottish-orienteering.org/feed",
       "siteUrl": "https://www.scottish-orienteering.org",
       "articles": [
+        {
+          "id": "https://www.scottish-orienteering.org/?p=58420",
+          "author": "judybell",
+          "description": "The future seems bright when we see the fantastic work of our young orienteers. Congratulations to Calum Robertson from ESOC […]",
+          "link": "https://www.scottish-orienteering.org/news/young-orienteering-of-the-year-2026/?utm_source=rss&utm_medium=rss&utm_campaign=young-orienteering-of-the-year-2026",
+          "publishedOn": "2026-12-02T12:47:17.000Z",
+          "wordCount": 1986,
+          "title": "Young Orienteer of the Year 2026",
+          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-25-at-21.05.19-1-771x1024.jpeg"
+        },
         {
           "id": "https://www.scottish-orienteering.org/?p=58415",
           "author": "hollystodgell",
@@ -552,16 +552,6 @@
           "wordCount": 2455,
           "title": "Recognising Junior Volunteers: Volunteer Awards and Young Orienteer of the Year",
           "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/Spot-Prizes-768x1024.jpg"
-        },
-        {
-          "id": "https://www.scottish-orienteering.org/?p=58195",
-          "author": "judybell",
-          "description": "Thanks to our members from across Scotland who joined us on Monday evening for the final community conversation in the […]",
-          "link": "https://www.scottish-orienteering.org/news/november-community-conversation-coaching/?utm_source=rss&utm_medium=rss&utm_campaign=november-community-conversation-coaching",
-          "publishedOn": "2026-11-03T16:35:37.000Z",
-          "wordCount": 2832,
-          "title": "November Community Conversation: Coaching",
-          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/Star-Award-2-1.jpg"
         }
       ]
     },
@@ -669,16 +659,6 @@
           "wordCount": 4315,
           "title": "📢NI Colour Series 6 Online Entry Closes soon!",
           "imageUrl": "https://www.niorienteering.org.uk/wp-content/uploads/2026/11/NICS-Urban.png"
-        },
-        {
-          "id": "https://www.niorienteering.org.uk/?p=7777",
-          "author": "Richard Gamble",
-          "description": "There is so much happening in November that it should be renamed O-vember! So you don’t miss out on what is going on – here is a list of all the event entry deadlines. Hover and click on the links for more details and to...\nThe post So much on in November! appeared first on NI Orienteering Association.",
-          "link": "https://www.niorienteering.org.uk/so-much-on-in-november/",
-          "publishedOn": "2026-11-03T19:00:29.000Z",
-          "wordCount": 4356,
-          "title": "So much on in November!",
-          "imageUrl": "https://i0.wp.com/www.niorienteering.org.uk/wp-content/uploads/2026/11/Whats-on-in-.-12.png?fit=940%2C788&ssl=1"
         }
       ]
     },
@@ -687,6 +667,26 @@
       "feedUrl": "https://orienteering.asn.au/feed",
       "siteUrl": "https://orienteering.asn.au",
       "articles": [
+        {
+          "id": "https://orienteering.asn.au/?p=17510",
+          "author": "Elizabeth L",
+          "description": "Orienteering Australia is seeking to fill the new role of National MTBO Team Coach for 2027, involving attendance at WMTBOC 2027 from 10-16 June in Latvia.\nThe post National MTBO Team Coach Position first appeared on Orienteering Australia.",
+          "link": "https://orienteering.asn.au/national-mtbo-team-coach-position/",
+          "publishedOn": "2026-12-03T03:16:19.000Z",
+          "wordCount": 2483,
+          "title": "National MTBO Team Coach Position",
+          "imageUrl": "https://orienteering.asn.au/wp-content/uploads/2023/05/oa_logo_800w@2x.png"
+        },
+        {
+          "id": "https://orienteering.asn.au/?p=17504",
+          "author": "Elizabeth L",
+          "description": "The Summer Edition of The Australian Orienteer is now online.\nThe post The Australian Orienteer: Summer (December) Edition Now Online first appeared on Orienteering Australia.",
+          "link": "https://orienteering.asn.au/the-australian-orienteer-summer-december-edition-now-online/",
+          "publishedOn": "2026-12-03T02:42:12.000Z",
+          "wordCount": 2418,
+          "title": "The Australian Orienteer: Summer (December) Edition Now Online",
+          "imageUrl": "https://orienteering.asn.au/wp-content/uploads/2023/05/oa_logo_800w@2x.png"
+        },
         {
           "id": "https://orienteering.asn.au/?p=15173",
           "author": "Elizabeth L",
