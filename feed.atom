@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-03T14:00:53.887Z</updated>
+    <updated>2026-12-04T09:21:00.846Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -467,26 +467,6 @@ The post 📢NI Colour Series 6 Online Entry Closes soon! appeared first on NI O
 Summer Shorts and Sprints Race 5, Waverley Stadium, Sunday 15 November first appeared on Orienteering Victoria.]]></summary>
         <author>
             <name>Debbie Dodd</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Score beats Storm Boelo round Culbin]]></title>
-        <id>https://www.scottish-orienteering.org/?p=58211</id>
-        <link href="https://www.scottish-orienteering.org/news/score-beats-storm-boelo-round-culbin/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=score-beats-storm-boelo-round-culbin"/>
-        <updated>2026-11-04T16:27:04.000Z</updated>
-        <summary type="html"><![CDATA[The Scottish Score Championships planned in the glorious Culbin were due to be combined with the 6th Scottish Orienteering Urban […]]]></summary>
-        <author>
-            <name>nikkihoward</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Recognising Junior Volunteers: Volunteer Awards and Young Orienteer of the Year]]></title>
-        <id>https://www.scottish-orienteering.org/?p=58213</id>
-        <link href="https://www.scottish-orienteering.org/news/recognising-junior-volunteers-volunteer-awards-and-young-orienteer-of-the-year/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=recognising-junior-volunteers-volunteer-awards-and-young-orienteer-of-the-year"/>
-        <updated>2026-11-04T15:24:45.000Z</updated>
-        <summary type="html"><![CDATA[At the Interarea weekend the first winners of the Junior Volunteer Awards were announced. Listening to feedback from last years […]]]></summary>
-        <author>
-            <name>heidi</name>
         </author>
     </entry>
     <entry>
