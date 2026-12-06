@@ -200,6 +200,16 @@
       "siteUrl": "https://www.vicorienteering.asn.au",
       "articles": [
         {
+          "id": "https://www.vicorienteering.asn.au/?p=15947",
+          "author": "Debbie Dodd",
+          "description": "The winners are announced! Presentations will be at the Vic Sprint Champs at Deakin Burwood\nSummer Shorts and Sprints – And The Winners Are … first appeared on Orienteering Victoria.",
+          "link": "https://www.vicorienteering.asn.au/summer-shorts-and-sprints-2026/",
+          "publishedOn": "2026-11-21T03:45:54.000Z",
+          "wordCount": 1227,
+          "title": "Summer Shorts and Sprints – And The Winners Are …",
+          "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
+        },
+        {
           "id": "https://www.vicorienteering.asn.au/?p=16095",
           "author": "Debbie Dodd",
           "description": "",
@@ -276,6 +286,16 @@
       "feedUrl": "https://www.orienteering.ie/feed",
       "siteUrl": "https://www.orienteering.ie",
       "articles": [
+        {
+          "id": "https://www.orienteering.ie/?p=23516",
+          "author": "Operations Manager",
+          "description": "Get ready to navigate and race your way around UCC and Cork City! Join us for a fantastic weekend of urban orienteering, featuring the Irish Open Sprint Championships, a fun Retro Event and an Urban Race. Cork | 25–26 September 2027 Enter through SI Entries here Event info will be updated through our website here. […]",
+          "link": "https://www.orienteering.ie/hit-the-town-entries-open/",
+          "publishedOn": "2026-12-06T09:42:00.000Z",
+          "wordCount": 1286,
+          "title": "Hit-The-Town Entries Open!",
+          "imageUrl": null
+        },
         {
           "id": "https://www.orienteering.ie/?p=23459",
           "author": "Deirdre",
@@ -375,16 +395,6 @@
           "wordCount": 2579,
           "title": "Results| 2026 Allardale Score | Allardale Park, Medina County| Sunday, November 8, 2026",
           "imageUrl": "https://neooc.com/wp-content/uploads/2026/11/IMG_20261108_111809779_HDR-300x226.jpg"
-        },
-        {
-          "id": "https://neooc.com/?p=51554",
-          "author": "Northeast Ohio Orienteering Club",
-          "description": "This TV segment is airing this weekend on Applause on Friday, Saturday and Sunday (Nov. 6-8) on PBS. Full story by Zaria Johnson / Ideastream Public Media",
-          "link": "https://neooc.com/ousa-masters-nationals-npr-applause-tv-segment-cleveland-ideastream-public-media/",
-          "publishedOn": "2026-11-07T02:27:59.000Z",
-          "wordCount": 2349,
-          "title": "OUSA Masters Nationals | NPR Applause TV Segment | Cleveland Ideastream Public Media",
-          "imageUrl": "https://neooc.com/wp-content/uploads/2026/11/OUSA_Masters_2026_YouTube.png"
         }
       ]
     },

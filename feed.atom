@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-06T04:39:31.721Z</updated>
+    <updated>2026-12-06T14:48:59.417Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Hit-The-Town Entries Open!]]></title>
+        <id>https://www.orienteering.ie/?p=23516</id>
+        <link href="https://www.orienteering.ie/hit-the-town-entries-open/"/>
+        <updated>2026-12-06T09:42:00.000Z</updated>
+        <summary type="html"><![CDATA[Get ready to navigate and race your way around UCC and Cork City! Join us for a fantastic weekend of urban orienteering, featuring the Irish Open Sprint Championships, a fun Retro Event and an Urban Race. Cork | 25–26 September 2027 Enter through SI Entries here Event info will be updated through our website here. […]]]></summary>
+        <author>
+            <name>Operations Manager</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[National MTBO Team Coach Position]]></title>
         <id>https://orienteering.asn.au/?p=17510</id>
@@ -190,6 +200,17 @@ The post University Colours appeared first on NI Orienteering Association.]]></s
 Apply for a Team Leaders Position at 2027 International Elite Championships first appeared on Orienteering Australia.]]></summary>
         <author>
             <name>Elizabeth L</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Summer Shorts and Sprints – And The Winners Are …]]></title>
+        <id>https://www.vicorienteering.asn.au/?p=15947</id>
+        <link href="https://www.vicorienteering.asn.au/summer-shorts-and-sprints-2026/"/>
+        <updated>2026-11-21T03:45:54.000Z</updated>
+        <summary type="html"><![CDATA[The winners are announced! Presentations will be at the Vic Sprint Champs at Deakin Burwood
+Summer Shorts and Sprints – And The Winners Are … first appeared on Orienteering Victoria.]]></summary>
+        <author>
+            <name>Debbie Dodd</name>
         </author>
     </entry>
     <entry>
@@ -435,16 +456,6 @@ The post 🌙🏆NI Orienteering Night Champs – Entries close soon! appeared f
 REGISTRATIONS EXTENDED – National Junior Camp 2026 first appeared on Orienteering Australia.]]></summary>
         <author>
             <name>Elizabeth L</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OUSA Masters Nationals | NPR Applause TV Segment | Cleveland Ideastream Public Media]]></title>
-        <id>https://neooc.com/?p=51554</id>
-        <link href="https://neooc.com/ousa-masters-nationals-npr-applause-tv-segment-cleveland-ideastream-public-media/"/>
-        <updated>2026-11-07T02:27:59.000Z</updated>
-        <summary type="html"><![CDATA[This TV segment is airing this weekend on Applause on Friday, Saturday and Sunday (Nov. 6-8) on PBS. Full story by Zaria Johnson / Ideastream Public Media]]></summary>
-        <author>
-            <name>Northeast Ohio Orienteering Club</name>
         </author>
     </entry>
     <entry>
