@@ -532,16 +532,6 @@
           "wordCount": 1894,
           "title": "TAY seeking Club Development Officer",
           "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/Club-Development-Officer-1-1024x912.png"
-        },
-        {
-          "id": "https://www.scottish-orienteering.org/?p=58247",
-          "author": "nikkihoward",
-          "description": "The Halloween weekend saw East Area clubs hosting the Junior Inter Areas Weekend, which combines a relay on the Saturday […]",
-          "link": "https://www.scottish-orienteering.org/news/east-area-put-the-spooky-into-another-successful-junior-inter-areas-weekend/?utm_source=rss&utm_medium=rss&utm_campaign=east-area-put-the-spooky-into-another-successful-junior-inter-areas-weekend",
-          "publishedOn": "2026-11-09T11:48:38.000Z",
-          "wordCount": 3054,
-          "title": "East Area hosts spookily successful Junior Inter Areas Weekend",
-          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/Screenshot-2026-11-09-100206.png"
         }
       ]
     },
@@ -550,6 +540,16 @@
       "feedUrl": "https://niorienteering.org.uk/feed",
       "siteUrl": "https://www.niorienteering.org.uk/",
       "articles": [
+        {
+          "id": "https://www.niorienteering.org.uk/?p=7868",
+          "author": "NIOA Secretary",
+          "description": "NIJOS (Northern Ireland Junior Orienteering Squad) joined forces with the 16 year olds for the annual JROS (Junior Regional Orienteering Squads) coaching weekend in the Lake District. This calendar highlight is usually exclusively for M/W 16s and this year the camp moved from Hawkshead Youth...\nThe post JROS and OF Combine Forces in the Lake District appeared first on NI Orienteering Association.",
+          "link": "https://www.niorienteering.org.uk/jros-and-of-combine-forces-in-the-lake-district/",
+          "publishedOn": "2026-12-08T21:20:46.000Z",
+          "wordCount": 5079,
+          "title": "JROS and OF Combine Forces in the Lake District",
+          "imageUrl": "https://www.niorienteering.org.uk/wp-content/uploads/2026/11/Holme-Fell.jpeg"
+        },
         {
           "id": "https://www.niorienteering.org.uk/?p=7897",
           "author": "NIOA Secretary",
