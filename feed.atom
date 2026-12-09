@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-09T02:58:46.459Z</updated>
+    <updated>2026-12-09T19:33:43.399Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -445,17 +445,6 @@ The post ⏰ Night Champs – Entries close at midnight tonight! appeared first 
 Park Street Update, November 17-23 first appeared on Orienteering Victoria.]]></summary>
         <author>
             <name>Debbie Dodd</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[🌙🏆NI Orienteering Night Champs – Entries close soon!]]></title>
-        <id>https://www.niorienteering.org.uk/?p=7784</id>
-        <link href="https://www.niorienteering.org.uk/%f0%9f%8c%99%f0%9f%8f%86ni-orienteering-night-champs-entries-close-soon/"/>
-        <updated>2026-11-09T19:00:23.000Z</updated>
-        <summary type="html"><![CDATA[🌙 Entries are now open for the NI Orienteering Night Championships 2026! 📍 Sir Thomas and Lady Dixon Park 📅 Wednesday 18 November 2026 Navigate, race and compete in Northern Ireland’s premier night orienteering event. ⏰ Entries close at midnight on 11 November. 🧭 Enter...
-The post 🌙🏆NI Orienteering Night Champs – Entries close soon! appeared first on NI Orienteering Association.]]></summary>
-        <author>
-            <name>Richard Gamble</name>
         </author>
     </entry>
     <entry>
