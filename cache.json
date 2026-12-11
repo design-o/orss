@@ -210,6 +210,16 @@
           "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
         },
         {
+          "id": "https://www.vicorienteering.asn.au/?p=13391",
+          "author": "Debbie Dodd",
+          "description": "Find out what's coming up at Park Street Summer Series this week\nPark Street Update, December 8-14 first appeared on Orienteering Victoria.",
+          "link": "https://www.vicorienteering.asn.au/parkstreet-update/",
+          "publishedOn": "2026-12-01T23:41:54.000Z",
+          "wordCount": 1122,
+          "title": "Park Street Update, December 8-14",
+          "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
+        },
+        {
           "id": "https://www.vicorienteering.asn.au/?p=16109",
           "author": "Debbie Dodd",
           "description": "",
@@ -362,16 +372,6 @@
           "wordCount": 1782,
           "title": "Wandsworth Common Night-O Results",
           "imageUrl": "https://slow.org.uk/wordpress/wp-content/uploads/racereports/wandsworth-results-nov2024/files/Wandsworth_night2.jpg"
-        },
-        {
-          "id": "https://slow.org.uk/?p=26172",
-          "author": "James Haynes",
-          "description": "Well done to everyone who came down to Oval on a damp and cold evening. Thanks to the Fentiman Arms for having us. Final results [...]",
-          "link": "https://slow.org.uk/streeto/kennington-street-o-results-2/",
-          "publishedOn": "2026-11-11T07:57:10.000Z",
-          "wordCount": 1749,
-          "title": "Kennington Street-O results",
-          "imageUrl": "https://slow.org.uk/wordpress/wp-content/uploads/files/PXL_20261110_182507451-scaled.jpg"
         }
       ]
     },
