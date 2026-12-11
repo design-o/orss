@@ -379,7 +379,18 @@
       "title": "Orienteering New Zealand",
       "feedUrl": "https://www.orienteering.org.nz/feed",
       "siteUrl": "https://www.orienteering.org.nz",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://www.orienteering.org.nz/?post_type=news&p=66998",
+          "author": "Callum Wishart",
+          "description": "Peninsula and Plains Orienteering Club is excited to be hosting the Taitonga – SouthIsland Orienteering Championships 2027 in South Canterbury over Waitangi Weekend6-8th of February. All embargoed areas are strictly off-limits. No one intending to compete, or who mayinfluence the race results, may enter these areas until the end of the competition.Anyone breaching these risks […]\nTaitonga Orienteering Championships 2027 | Embargo Notice first appeared on Orienteering New Zealand.",
+          "link": "https://www.orienteering.org.nz/news/taitonga-orienteering-championships-2027-embargo-notice/",
+          "publishedOn": "2026-12-11T21:18:33.000Z",
+          "wordCount": 2286,
+          "title": "Taitonga Orienteering Championships 2027 | Embargo Notice",
+          "imageUrl": "https://www.orienteering.org.nz/wp-content/uploads/2026/12/south-nz-sights-lake-tekapo-banner.jpg"
+        }
+      ]
     },
     {
       "title": "O-Blog – Northeastern Ohio Orienteering Club",
@@ -403,6 +414,16 @@
       "feedUrl": "https://scottish-orienteering.org/feed",
       "siteUrl": "https://www.scottish-orienteering.org",
       "articles": [
+        {
+          "id": "https://www.scottish-orienteering.org/?p=58469",
+          "author": "judybell",
+          "description": "Junior Pathways: Exploring opportunities for all The 1st of our new series of information and skills workshops for members will […]",
+          "link": "https://www.scottish-orienteering.org/news/community-workshop-january-2027/?utm_source=rss&utm_medium=rss&utm_campaign=community-workshop-january-2027",
+          "publishedOn": "2026-12-11T15:53:11.000Z",
+          "wordCount": 1890,
+          "title": "Community Workshop January 2027",
+          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/12/3-1-1024x768.png"
+        },
         {
           "id": "https://www.scottish-orienteering.org/?p=58420",
           "author": "judybell",
@@ -492,36 +513,6 @@
           "wordCount": 2178,
           "title": "To Charge or not to Charge?",
           "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/647598001_1435624338349221_794623258161602818_n.jpg"
-        },
-        {
-          "id": "https://www.scottish-orienteering.org/?p=58278",
-          "author": "nikkihoward",
-          "description": "Every year at the Junior Inter Areas, the SOA team takes the opportunity to update the juniors on the efforts […]",
-          "link": "https://www.scottish-orienteering.org/news/listening-to-the-future-juniors-provide-their-perspective/?utm_source=rss&utm_medium=rss&utm_campaign=listening-to-the-future-juniors-provide-their-perspective",
-          "publishedOn": "2026-11-11T18:47:15.000Z",
-          "wordCount": 2367,
-          "title": "Listening to the Future: Juniors provide their perspective",
-          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/SAO-Junior-Feedback-session-1024x768.jpg"
-        },
-        {
-          "id": "https://www.scottish-orienteering.org/?p=58300",
-          "author": "nikkihoward",
-          "description": "The Scottish Junior Orienteering Squad (ScotJOS) has now been finalised for 2026/2027 with 34 juniors accepting their place on the […]",
-          "link": "https://www.scottish-orienteering.org/news/scotjos-squad-selected-for-2026-2027-travel-to-knapdale/?utm_source=rss&utm_medium=rss&utm_campaign=scotjos-squad-selected-for-2026-2027-travel-to-knapdale",
-          "publishedOn": "2026-11-11T11:52:48.000Z",
-          "wordCount": 2171,
-          "title": "ScotJOS squad selected for 2026/2027 travel to Knapdale",
-          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/IMG_2046-1024x767.jpg"
-        },
-        {
-          "id": "https://www.scottish-orienteering.org/?p=58294",
-          "author": "nikkihoward",
-          "description": "Following the successful bid for funding from the Sportscotland Club Support Programme, Tayside Orienteers (TAY) are now advertising for a […]",
-          "link": "https://www.scottish-orienteering.org/news/tay-seeking-club-development-officer/?utm_source=rss&utm_medium=rss&utm_campaign=tay-seeking-club-development-officer",
-          "publishedOn": "2026-11-11T10:25:35.000Z",
-          "wordCount": 1894,
-          "title": "TAY seeking Club Development Officer",
-          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/Club-Development-Officer-1-1024x912.png"
         }
       ]
     },
@@ -619,16 +610,6 @@
           "wordCount": 4358,
           "title": "NI Colour Series 7, Coleraine",
           "imageUrl": "https://i0.wp.com/www.niorienteering.org.uk/wp-content/uploads/2026/11/NICS7-UUC.png?fit=940%2C788&ssl=1"
-        },
-        {
-          "id": "https://www.niorienteering.org.uk/?p=7787",
-          "author": "Richard Gamble",
-          "description": "🏆NI Night Champs – Navigate, race and compete in Northern Ireland’s premier night orienteering event. 📍 Sir Thomas and Lady Dixon Park 📅 Wednesday 18 November 2026 🧭 Enter now and don’t miss out! ℹ️To enter visit: https://lvo.org.uk/allfixtures/ni-night-champs-26/\nThe post ⏰ Night Champs – Entries close at midnight tonight! appeared first on NI Orienteering Association.",
-          "link": "https://www.niorienteering.org.uk/%e2%8f%b0-night-champs-entries-close-at-midnight-tonight/",
-          "publishedOn": "2026-11-11T13:00:44.000Z",
-          "wordCount": 4337,
-          "title": "⏰ Night Champs – Entries close at midnight tonight!",
-          "imageUrl": "https://i0.wp.com/www.niorienteering.org.uk/wp-content/uploads/2026/11/Night-Champs-1.png?fit=1200%2C630&ssl=1"
         }
       ]
     },
