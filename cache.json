@@ -344,6 +344,16 @@
       "siteUrl": "https://slow.org.uk",
       "articles": [
         {
+          "id": "https://slow.org.uk/?p=26261",
+          "author": "James Haynes",
+          "description": "The fifth race in the 2026-27 Street-O series will be in Fulham, organised by James H and Lucy. The format is a 1 hour time [...]",
+          "link": "https://slow.org.uk/streeto/fulham-street-o-tuesday-12th-january/",
+          "publishedOn": "2026-12-12T10:36:44.000Z",
+          "wordCount": 2535,
+          "title": "Fulham Street-O, Tuesday 12th January",
+          "imageUrl": "https://slow.org.uk/wordpress/wp-content/uploads/files/Street-O_clue_examples.png"
+        },
+        {
           "id": "https://slow.org.uk/?p=26213",
           "author": "Matthias Mahr",
           "description": "Enter here. Please note this is a closed event for SLOW members only. If you’re not yet a member, do join! A great chance to [...]",
@@ -503,16 +513,6 @@
           "wordCount": 1848,
           "title": "Have views on the Scottish Outdoor Access Code?",
           "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/paint-1024x538.png"
-        },
-        {
-          "id": "https://www.scottish-orienteering.org/?p=58316",
-          "author": "heidi",
-          "description": "Knowing how much and if to charge for beginner activities can be challenging. If priced too high it can put […]",
-          "link": "https://www.scottish-orienteering.org/news/to-charge-or-not-to-charge/?utm_source=rss&utm_medium=rss&utm_campaign=to-charge-or-not-to-charge",
-          "publishedOn": "2026-11-12T14:53:54.000Z",
-          "wordCount": 2178,
-          "title": "To Charge or not to Charge?",
-          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/647598001_1435624338349221_794623258161602818_n.jpg"
         }
       ]
     },
@@ -600,16 +600,6 @@
           "wordCount": 4304,
           "title": "📢NICS7 ENTRIES CLOSE TOMORROW!",
           "imageUrl": "https://i0.wp.com/www.niorienteering.org.uk/wp-content/uploads/2026/11/NICS7-UUC-2.png?fit=940%2C788&ssl=1"
-        },
-        {
-          "id": "https://www.niorienteering.org.uk/?p=7790",
-          "author": "Richard Gamble",
-          "description": "📢Entries close this Sunday 15 November, so enter now and don’t miss out on the final Colour Series race of the year! 👋NWOC invite you to explore the interesting campus grounds of UU Coleraine on Saturday 21 November, from 11am. ⚪🟡🟠🟢🔵🟤There will be the full...\nThe post NI Colour Series 7, Coleraine appeared first on NI Orienteering Association.",
-          "link": "https://www.niorienteering.org.uk/ni-colour-series-7-coleraine/",
-          "publishedOn": "2026-11-12T19:00:11.000Z",
-          "wordCount": 4358,
-          "title": "NI Colour Series 7, Coleraine",
-          "imageUrl": "https://i0.wp.com/www.niorienteering.org.uk/wp-content/uploads/2026/11/NICS7-UUC.png?fit=940%2C788&ssl=1"
         }
       ]
     },
