@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-12T12:46:32.516Z</updated>
+    <updated>2026-12-13T07:09:08.275Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -383,25 +383,6 @@ The post 📢NICS7 ENTRIES CLOSE TOMORROW! appeared first on NI Orienteering Ass
         <id>https://www.vicorienteering.asn.au/?p=16037</id>
         <link href="https://www.vicorienteering.asn.au/victorian-sprint-champs-deakin-dash-and-celebration-of-hania-sun-nov-29/"/>
         <updated>2026-11-14T04:34:36.000Z</updated>
-        <author>
-            <name>Debbie Dodd</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Have views on the Scottish Outdoor Access Code?]]></title>
-        <id>https://www.scottish-orienteering.org/?p=58330</id>
-        <link href="https://www.scottish-orienteering.org/news/have-views-on-the-scottish-outdoor-access-code/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=have-views-on-the-scottish-outdoor-access-code"/>
-        <updated>2026-11-13T12:35:52.000Z</updated>
-        <summary type="html"><![CDATA[The Scottish Outdoor Access Code is 22 years old next February! The Scottish Parliament’s Rural Affairs Committee want everyone’s views […]]]></summary>
-        <author>
-            <name>nikkihoward</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Victorian Primary School Orienteering Championships East and West, November and December]]></title>
-        <id>https://www.vicorienteering.asn.au/?p=16061</id>
-        <link href="https://www.vicorienteering.asn.au/victorian-primary-school-orienteering-championships-east-and-west-november-and-december/"/>
-        <updated>2026-11-13T05:00:35.000Z</updated>
         <author>
             <name>Debbie Dodd</name>
         </author>
