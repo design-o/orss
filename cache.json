@@ -287,6 +287,16 @@
       "siteUrl": "https://www.orienteering.ie",
       "articles": [
         {
+          "id": "https://www.orienteering.ie/?p=23539",
+          "author": "Operations Manager",
+          "description": "Orienteering Ireland's club membership is now live on SI Entries for 2027!",
+          "link": "https://www.orienteering.ie/join-the-adventure/",
+          "publishedOn": "2026-12-15T22:00:00.000Z",
+          "wordCount": 1289,
+          "title": "Join the Adventure!",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.orienteering.ie/?p=23516",
           "author": "Operations Manager",
           "description": "Get ready to navigate and race your way around UCC and Cork City! Join us for a fantastic weekend of urban orienteering, featuring the Irish Open Sprint Championships, a fun Retro Event and an Urban Race. Cork | 25–26 September 2027 Enter through SI Entries here Event info will be updated through our website here. […]",
@@ -491,6 +501,16 @@
       "feedUrl": "https://niorienteering.org.uk/feed",
       "siteUrl": "https://www.niorienteering.org.uk/",
       "articles": [
+        {
+          "id": "https://www.niorienteering.org.uk/?p=7963",
+          "author": "NIOA Secretary",
+          "description": "We are now at the time of year when memberships are to be renewed for 2027. Remember that membership runs on the callander year. Thanks to the 95 members who are already signed up for next year, which leaves 189 members who will have their...\nThe post Tis the Season to Renew Membership appeared first on NI Orienteering Association.",
+          "link": "https://www.niorienteering.org.uk/tis-the-season-to-renew-membership/",
+          "publishedOn": "2026-12-15T19:58:13.000Z",
+          "wordCount": 4458,
+          "title": "Tis the Season to Renew Membership",
+          "imageUrl": "https://www.niorienteering.org.uk/wp-content/uploads/2017/12/membership.jpg"
+        },
         {
           "id": "https://www.niorienteering.org.uk/?p=7868",
           "author": "NIOA Secretary",
