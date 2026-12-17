@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-16T20:30:45.229Z</updated>
+    <updated>2026-12-17T03:45:53.841Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[New Zealand Junior Orienteering Squad]]></title>
+        <id>https://www.orienteering.org.nz/?post_type=news&amp;p=67036</id>
+        <link href="https://www.orienteering.org.nz/news/new-zealand-junior-orienteering-squad/"/>
+        <updated>2026-12-17T01:32:01.000Z</updated>
+        <summary type="html"><![CDATA[The NZ Junior Orienteering Squad brings together keen and committed young orienteers who want to develop their skills and prepare to perform at their best on the international stage. With JWOC 2029 as a key longer-term goal, the Squad will also support juniors targeting strong performances at JWOC and other international competitions over the next […]
+New Zealand Junior Orienteering Squad first appeared on Orienteering New Zealand.]]></summary>
+        <author>
+            <name>Joolz</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Join the Adventure!]]></title>
         <id>https://www.orienteering.ie/?p=23539</id>
