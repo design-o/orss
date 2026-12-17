@@ -268,16 +268,6 @@
           "wordCount": 1234,
           "title": "Twilight Summer Sprints in Macedon Ranges, Wednesday Evenings in December",
           "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
-        },
-        {
-          "id": "https://www.vicorienteering.asn.au/?p=16100",
-          "author": "Debbie Dodd",
-          "description": "",
-          "link": "https://www.vicorienteering.asn.au/orienteering-victoria-2027-calendar/",
-          "publishedOn": "2026-11-18T04:54:09.000Z",
-          "wordCount": 1033,
-          "title": "Orienteering Victoria 2027 Calendar",
-          "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
         }
       ]
     },
@@ -425,6 +415,26 @@
       "siteUrl": "https://www.scottish-orienteering.org",
       "articles": [
         {
+          "id": "https://www.scottish-orienteering.org/?p=58545",
+          "author": "nikkihoward",
+          "description": "We are extremely proud of the work our community does to ensure Orienteering is a thriving sport for all generations […]",
+          "link": "https://www.scottish-orienteering.org/news/impact-report-looks-to-some-of-the-highlights-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=impact-report-looks-to-some-of-the-highlights-of-2026",
+          "publishedOn": "2026-12-17T15:48:47.000Z",
+          "wordCount": 1928,
+          "title": "Impact Report looks to the highlights of 2026 and progress made against Strategy",
+          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/12/Untitled-Design-1-1024x538.png"
+        },
+        {
+          "id": "https://www.scottish-orienteering.org/?p=58541",
+          "author": "nikkihoward",
+          "description": "The World Anti-Doping Code (the Code) is the global rulebook for anti-doping in sport. Managed by the World Anti-Doping Agency […]",
+          "link": "https://www.scottish-orienteering.org/news/changes-to-world-anti-doping-code-and-2027-list-of-prohibited-list/?utm_source=rss&utm_medium=rss&utm_campaign=changes-to-world-anti-doping-code-and-2027-list-of-prohibited-list",
+          "publishedOn": "2026-12-17T15:21:05.000Z",
+          "wordCount": 2127,
+          "title": "Changes to World Anti-Doping Code and 2027 List of Prohibited List",
+          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/12/unnamed.jpg"
+        },
+        {
           "id": "https://www.scottish-orienteering.org/?p=58469",
           "author": "judybell",
           "description": "Junior Pathways: Exploring opportunities for all The 1st of our new series of information and skills workshops for members will […]",
@@ -493,16 +503,6 @@
           "wordCount": 2295,
           "title": "Athlete Development with Talent Scotland",
           "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/20261122_095010-cut-1024x737.jpg"
-        },
-        {
-          "id": "https://www.scottish-orienteering.org/?p=58343",
-          "author": "nikkihoward",
-          "description": "2027 is looking like a busy year with lots of exciting events from the Scottish 6 Days Perthshire which will […]",
-          "link": "https://www.scottish-orienteering.org/news/call-out-for-controllers-for-events-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=call-out-for-controllers-for-events-in-2027",
-          "publishedOn": "2026-11-17T16:46:35.000Z",
-          "wordCount": 2056,
-          "title": "Call out for controllers for Events in 2027",
-          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/08/55186009504_6c286b1ef6_k-1024x856.jpg"
         }
       ]
     },

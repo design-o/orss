@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T12:00:19.719Z</updated>
+    <updated>2026-12-17T17:44:38.921Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Impact Report looks to the highlights of 2026 and progress made against Strategy]]></title>
+        <id>https://www.scottish-orienteering.org/?p=58545</id>
+        <link href="https://www.scottish-orienteering.org/news/impact-report-looks-to-some-of-the-highlights-of-2026/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=impact-report-looks-to-some-of-the-highlights-of-2026"/>
+        <updated>2026-12-17T15:48:47.000Z</updated>
+        <summary type="html"><![CDATA[We are extremely proud of the work our community does to ensure Orienteering is a thriving sport for all generations […]]]></summary>
+        <author>
+            <name>nikkihoward</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Changes to World Anti-Doping Code and 2027 List of Prohibited List]]></title>
+        <id>https://www.scottish-orienteering.org/?p=58541</id>
+        <link href="https://www.scottish-orienteering.org/news/changes-to-world-anti-doping-code-and-2027-list-of-prohibited-list/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=changes-to-world-anti-doping-code-and-2027-list-of-prohibited-list"/>
+        <updated>2026-12-17T15:21:05.000Z</updated>
+        <summary type="html"><![CDATA[The World Anti-Doping Code (the Code) is the global rulebook for anti-doping in sport. Managed by the World Anti-Doping Agency […]]]></summary>
+        <author>
+            <name>nikkihoward</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[New Zealand Junior Orienteering Squad]]></title>
         <id>https://www.orienteering.org.nz/?post_type=news&amp;p=67036</id>
@@ -378,25 +398,6 @@ The post NI Colour Series and Night Champs Report 🏆 appeared first on NI Orie
         <updated>2026-11-19T05:40:23.000Z</updated>
         <author>
             <name>Debbie Dodd</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Orienteering Victoria 2027 Calendar]]></title>
-        <id>https://www.vicorienteering.asn.au/?p=16100</id>
-        <link href="https://www.vicorienteering.asn.au/orienteering-victoria-2027-calendar/"/>
-        <updated>2026-11-18T04:54:09.000Z</updated>
-        <author>
-            <name>Debbie Dodd</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Call out for controllers for Events in 2027]]></title>
-        <id>https://www.scottish-orienteering.org/?p=58343</id>
-        <link href="https://www.scottish-orienteering.org/news/call-out-for-controllers-for-events-in-2027/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=call-out-for-controllers-for-events-in-2027"/>
-        <updated>2026-11-17T16:46:35.000Z</updated>
-        <summary type="html"><![CDATA[2027 is looking like a busy year with lots of exciting events from the Scottish 6 Days Perthshire which will […]]]></summary>
-        <author>
-            <name>nikkihoward</name>
         </author>
     </entry>
     <entry>
