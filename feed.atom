@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T17:44:38.921Z</updated>
+    <updated>2026-12-17T21:35:11.013Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -173,6 +173,15 @@ The post The Australian Orienteer: Summer (December) Edition Now Online first ap
         <summary type="html"><![CDATA[The future seems bright when we see the fantastic work of our young orienteers. Congratulations to Calum Robertson from ESOC […]]]></summary>
         <author>
             <name>judybell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Orienteering Victoria 2027 Calendar]]></title>
+        <id>https://www.vicorienteering.asn.au/?p=16100</id>
+        <link href="https://www.vicorienteering.asn.au/orienteering-victoria-2027-calendar/"/>
+        <updated>2026-12-02T04:54:09.000Z</updated>
+        <author>
+            <name>Debbie Dodd</name>
         </author>
     </entry>
     <entry>
