@@ -2,10 +2,74 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-18T11:43:08.937Z</updated>
+    <updated>2026-12-18T17:00:28.718Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Could you be the CLYDE Development Officer?]]></title>
+        <id>https://www.scottish-orienteering.org/?p=58568</id>
+        <link href="https://www.scottish-orienteering.org/news/could-you-be-the-clyde-development-officer/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=could-you-be-the-clyde-development-officer"/>
+        <updated>2026-12-18T12:37:00.000Z</updated>
+        <summary type="html"><![CDATA[With the help of the sportscotland Club Support Scheme CLYDE (Clydeside Orienteers) are seeking an energetic, self-motivated Club Development Officer […]]]></summary>
+        <author>
+            <name>nikkihoward</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Volunteer Gathering at the Big Weekend]]></title>
+        <id>https://www.scottish-orienteering.org/?p=58510</id>
+        <link href="https://www.scottish-orienteering.org/news/volunteer-gathering-at-the-big-weekend/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=volunteer-gathering-at-the-big-weekend"/>
+        <updated>2026-12-18T11:41:42.000Z</updated>
+        <summary type="html"><![CDATA[Without our volunteers this sport would not be possible. We are therefore taking an opportunity to spend some time when […]]]></summary>
+        <author>
+            <name>nikkihoward</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Katoa Po | Sat 20-Sun 21 March 2027]]></title>
+        <id>https://www.orienteering.org.nz/?p=67057</id>
+        <link href="https://www.orienteering.org.nz/blog/katoa-po-sat-20-sun-21-march-2027/"/>
+        <updated>2026-12-18T04:50:52.000Z</updated>
+        <summary type="html"><![CDATA[Here is our bulletin 1 which has the main aspects for the 2027 Katoa Po. About the events The Saturday afternoon warmup event will be a short fun challenge. This year’s theme is Snakes and Ladders. Katoa Po is a Te Reo translation for “all night” and the weekend is based around the annual interclub […]
+Katoa Po | Sat 20-Sun 21 March 2027 first appeared on Orienteering New Zealand.]]></summary>
+        <author>
+            <name>Christo Peters</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Selection Notice – World Orienteering Championships 2027]]></title>
+        <id>https://www.orienteering.org.nz/?post_type=news&amp;p=67054</id>
+        <link href="https://www.orienteering.org.nz/news/selection-notice-world-orienteering-championships-2027/"/>
+        <updated>2026-12-18T04:35:37.000Z</updated>
+        <summary type="html"><![CDATA[This Selection Notice is issued by Orienteering NZ and sets out the basis on which the Senior Selection Panel will consider athletes for selection to the New Zealand team for the World Orienteering Championships (WOC) held in Veszprém, Hungary on 9-14 August 2027. Selection Panel The Senior Selection Panel (“Selectors”) is responsible for selecting the […]
+Selection Notice – World Orienteering Championships 2027 first appeared on Orienteering New Zealand.]]></summary>
+        <author>
+            <name>Christo Peters</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Selection Notice – Junior World Orienteering Championships 2027]]></title>
+        <id>https://www.orienteering.org.nz/?post_type=news&amp;p=67051</id>
+        <link href="https://www.orienteering.org.nz/news/selection-notice-junior-world-orienteering-championships-2027/"/>
+        <updated>2026-12-18T04:30:41.000Z</updated>
+        <summary type="html"><![CDATA[This Selection Notice is issued by Orienteering NZ and sets out the basis on which the Senior Selection Panel will consider athletes for selection to the New Zealand team for the Junior World Orienteering Championships (JWOC) held in Dolny Śląsk, Poland on 11-17 July 2027. Selection Panel The Senior Selection Panel (“Selectors”) is responsible for […]
+Selection Notice – Junior World Orienteering Championships 2027 first appeared on Orienteering New Zealand.]]></summary>
+        <author>
+            <name>Christo Peters</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Selection Notice – European Youth Orienteering Championships 2027]]></title>
+        <id>https://www.orienteering.org.nz/?post_type=news&amp;p=67048</id>
+        <link href="https://www.orienteering.org.nz/news/selection-notice-european-youth-orienteering-championships-2027/"/>
+        <updated>2026-12-18T04:23:04.000Z</updated>
+        <summary type="html"><![CDATA[This Selection Notice is issued by Orienteering NZ and sets out the basis on which the Senior Selection Panel will consider athletes for selection to the New Zealand team for the European Youth Orienteering Championships (EYOC) held in Liepāja, Latvia on 25-28 June 2027. Selection Panel The Senior Selection Panel (“Selectors”) is responsible for selecting […]
+Selection Notice – European Youth Orienteering Championships 2027 first appeared on Orienteering New Zealand.]]></summary>
+        <author>
+            <name>Christo Peters</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Your 2026 in Orienteering is ready]]></title>
         <id>https://www.orienteering.org.nz/?post_type=news&amp;p=67039</id>
