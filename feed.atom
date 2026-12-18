@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T21:35:11.013Z</updated>
+    <updated>2026-12-18T02:59:05.501Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Your 2026 in Orienteering is ready]]></title>
+        <id>https://www.orienteering.org.nz/?post_type=news&amp;p=67039</id>
+        <link href="https://www.orienteering.org.nz/news/your-2026-in-orienteering-is-ready/"/>
+        <updated>2026-12-17T23:57:18.000Z</updated>
+        <summary type="html"><![CDATA[How did your season stack up? O-Zone has put together a personal year in review for every orienteer with results on O-Zone. Your summary shows: how many races you ran, controls you punched and time you spent on course the clubs whose events you raced at your best placings your best leg, and the one […]
+Your 2026 in Orienteering is ready first appeared on Orienteering New Zealand.]]></summary>
+        <author>
+            <name>Callum Wishart</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Impact Report looks to the highlights of 2026 and progress made against Strategy]]></title>
         <id>https://www.scottish-orienteering.org/?p=58545</id>
