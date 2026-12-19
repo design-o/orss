@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-18T21:23:30.212Z</updated>
+    <updated>2026-12-19T02:55:44.353Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Nominations for the 2026 ONZ Awards]]></title>
+        <id>https://www.orienteering.org.nz/?post_type=news&amp;p=67061</id>
+        <link href="https://www.orienteering.org.nz/news/nominations-for-the-2026-onz-awards/"/>
+        <updated>2026-12-19T00:24:43.000Z</updated>
+        <summary type="html"><![CDATA[This year ONZ is welcoming nominations for ONZ Awards from clubs but they need to be received by Friday 5th March! If you have a good idea of worthy nominees, please let a committee member at your club know asap so your club can nominate them. The ONZ Annual Awards are quickly approaching and we […]
+Nominations for the 2026 ONZ Awards first appeared on Orienteering New Zealand.]]></summary>
+        <author>
+            <name>Christo Peters</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Could you be the CLYDE Development Officer?]]></title>
         <id>https://www.scottish-orienteering.org/?p=58568</id>
@@ -341,6 +352,15 @@ The post Yearn for Larne appeared first on NI Orienteering Association.]]></summ
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Twilight Summer Sprints in Macedon Ranges, Wednesday Evenings in December]]></title>
+        <id>https://www.vicorienteering.asn.au/?p=16059</id>
+        <link href="https://www.vicorienteering.asn.au/twilight-summer-sprints-in-macedon-ranges-wednesday-evenings-from-november-11/"/>
+        <updated>2026-11-29T05:40:23.000Z</updated>
+        <author>
+            <name>Debbie Dodd</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Leaning to Larne]]></title>
         <id>https://www.niorienteering.org.uk/?p=7863</id>
         <link href="https://www.niorienteering.org.uk/leaning-to-larne/"/>
@@ -462,17 +482,6 @@ Summer Shorts and Sprints – And The Winners Are … first appeared on Orientee
         <updated>2026-11-20T04:46:31.000Z</updated>
         <author>
             <name>Debbie Dodd</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NI Colour Series and Night Champs Report 🏆]]></title>
-        <id>https://www.niorienteering.org.uk/?p=7844</id>
-        <link href="https://www.niorienteering.org.uk/ni-colour-series-and-night-champs-report-%f0%9f%8f%86/"/>
-        <updated>2026-11-19T12:49:22.000Z</updated>
-        <summary type="html"><![CDATA[The last few days have been busy with NI competition, firstly on Sunday at Craigavon for Colour Series 6 and then last night at Sir Thomas and Lady Dixon Park for the NI Night Champs. Thank you to all who have come along to support...
-The post NI Colour Series and Night Champs Report 🏆 appeared first on NI Orienteering Association.]]></summary>
-        <author>
-            <name>Richard Gamble</name>
         </author>
     </entry>
     <entry>

@@ -240,6 +240,16 @@
           "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
         },
         {
+          "id": "https://www.vicorienteering.asn.au/?p=16059",
+          "author": "Debbie Dodd",
+          "description": "",
+          "link": "https://www.vicorienteering.asn.au/twilight-summer-sprints-in-macedon-ranges-wednesday-evenings-from-november-11/",
+          "publishedOn": "2026-11-29T05:40:23.000Z",
+          "wordCount": 1331,
+          "title": "Twilight Summer Sprints in Macedon Ranges, Wednesday Evenings in December",
+          "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
+        },
+        {
           "id": "https://www.vicorienteering.asn.au/?p=16037",
           "author": "Debbie Dodd",
           "description": "Here is your Vic Sprint Champs and Deakin Dash Race Wrap, along with photos\nVictorian Sprint Champs Run and Won first appeared on Orienteering Victoria.",
@@ -370,6 +380,16 @@
       "feedUrl": "https://www.orienteering.org.nz/feed",
       "siteUrl": "https://www.orienteering.org.nz",
       "articles": [
+        {
+          "id": "https://www.orienteering.org.nz/?post_type=news&p=67061",
+          "author": "Christo Peters",
+          "description": "This year ONZ is welcoming nominations for ONZ Awards from clubs but they need to be received by Friday 5th March! If you have a good idea of worthy nominees, please let a committee member at your club know asap so your club can nominate them. The ONZ Annual Awards are quickly approaching and we […]\nNominations for the 2026 ONZ Awards first appeared on Orienteering New Zealand.",
+          "link": "https://www.orienteering.org.nz/news/nominations-for-the-2026-onz-awards/",
+          "publishedOn": "2026-12-19T00:24:43.000Z",
+          "wordCount": 2389,
+          "title": "Nominations for the 2026 ONZ Awards",
+          "imageUrl": "https://www.orienteering.org.nz/wp-content/uploads/2026/12/Awards-Logo-scaled.jpg"
+        },
         {
           "id": "https://www.orienteering.org.nz/?p=67057",
           "author": "Christo Peters",
@@ -640,16 +660,6 @@
           "wordCount": 4403,
           "title": "University Colours",
           "imageUrl": "https://www.niorienteering.org.uk/wp-content/uploads/2026/11/UUC.jpg"
-        },
-        {
-          "id": "https://www.niorienteering.org.uk/?p=7844",
-          "author": "Richard Gamble",
-          "description": "The last few days have been busy with NI competition, firstly on Sunday at Craigavon for Colour Series 6 and then last night at Sir Thomas and Lady Dixon Park for the NI Night Champs. Thank you to all who have come along to support...\nThe post NI Colour Series and Night Champs Report 🏆 appeared first on NI Orienteering Association.",
-          "link": "https://www.niorienteering.org.uk/ni-colour-series-and-night-champs-report-%f0%9f%8f%86/",
-          "publishedOn": "2026-11-19T12:49:22.000Z",
-          "wordCount": 4926,
-          "title": "NI Colour Series and Night Champs Report 🏆",
-          "imageUrl": "https://i0.wp.com/www.niorienteering.org.uk/wp-content/uploads/2014/08/logo-slogan2.png?fit=397%2C110&ssl=1"
         }
       ]
     },
