@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T11:18:44.985Z</updated>
+    <updated>2026-12-20T16:27:13.556Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -667,17 +667,6 @@ Apply for a Team Leaders Position at 2027 International Elite Championships firs
         <updated>2026-11-21T04:34:36.000Z</updated>
         <summary type="html"><![CDATA[Here is your Vic Sprint Champs and Deakin Dash Race Wrap, along with photos
 Victorian Sprint Champs Run and Won first appeared on Orienteering Victoria.]]></summary>
-        <author>
-            <name>Debbie Dodd</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Summer Shorts and Sprints – And The Winners Are …]]></title>
-        <id>https://www.vicorienteering.asn.au/?p=15947</id>
-        <link href="https://www.vicorienteering.asn.au/summer-shorts-and-sprints-2026/"/>
-        <updated>2026-11-21T03:45:54.000Z</updated>
-        <summary type="html"><![CDATA[The winners are announced! Presentations will be at the Vic Sprint Champs at Deakin Burwood
-Summer Shorts and Sprints – And The Winners Are … first appeared on Orienteering Victoria.]]></summary>
         <author>
             <name>Debbie Dodd</name>
         </author>
