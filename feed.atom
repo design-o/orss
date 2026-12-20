@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-19T20:40:05.216Z</updated>
+    <updated>2026-12-20T02:40:59.680Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -527,6 +527,15 @@ The post Yearn for Larne appeared first on NI Orienteering Association.]]></summ
         <summary type="html"><![CDATA[Following a successful bid for funding from sportscotland’s Growth and Innovation fund, Scottish Orienteering has received funding to support the […]]]></summary>
         <author>
             <name>nikkihoward</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vic Weekly Training – December 13, Double Sprint]]></title>
+        <id>https://www.vicorienteering.asn.au/?p=16095</id>
+        <link href="https://www.vicorienteering.asn.au/vic-weekly-training-december-6-valley-picnic-ground-you-yangs/"/>
+        <updated>2026-11-30T04:46:31.000Z</updated>
+        <author>
+            <name>Debbie Dodd</name>
         </author>
     </entry>
     <entry>
