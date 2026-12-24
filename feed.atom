@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-24T03:56:54.512Z</updated>
+    <updated>2026-12-24T12:54:54.509Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -634,16 +634,6 @@ The post Leaning to Larne appeared first on NI Orienteering Association.]]></sum
         <summary type="html"><![CDATA[Last weekend Talent Scotland athletes gathered in Edinburgh for their annual Planning and Sports Science Camp. This was an opportunity […]]]></summary>
         <author>
             <name>judybell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wandsworth Common Night-O Results]]></title>
-        <id>https://slow.org.uk/?p=26192</id>
-        <link href="https://slow.org.uk/racereports/wandsworth-common-night-o-results/"/>
-        <updated>2026-11-24T22:34:38.000Z</updated>
-        <summary type="html"><![CDATA[I hope you all enjoyed your evening in Wandsworth Common. As usual here it was a fairly fast paced event, although it seems that I [...]]]></summary>
-        <author>
-            <name>James Gjertsen</name>
         </author>
     </entry>
     <entry>
