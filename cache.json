@@ -315,16 +315,6 @@
           "wordCount": 1280,
           "title": "Ted Russell RIP",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.orienteering.ie/?p=23409",
-          "author": "Operations Manager",
-          "description": "Check out the latest edition of The Download is now available for you to read. Find out what has been happening in orienteering across Ireland here!",
-          "link": "https://www.orienteering.ie/the-download-november-2026/",
-          "publishedOn": "2026-11-24T15:10:06.000Z",
-          "wordCount": 1225,
-          "title": "The Download November 2026",
-          "imageUrl": null
         }
       ]
     },
@@ -753,16 +743,6 @@
           "wordCount": 2272,
           "title": "Forth Valley Orienteers: Training and Newcomer Outreach",
           "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-16-at-14.18.46-1-771x1024.jpeg"
-        },
-        {
-          "id": "https://www.scottish-orienteering.org/?p=58370",
-          "author": "judybell",
-          "description": "Last weekend Talent Scotland athletes gathered in Edinburgh for their annual Planning and Sports Science Camp. This was an opportunity […]",
-          "link": "https://www.scottish-orienteering.org/news/athlete-development-with-talent-scotland/?utm_source=rss&utm_medium=rss&utm_campaign=athlete-development-with-talent-scotland",
-          "publishedOn": "2026-11-25T08:50:27.000Z",
-          "wordCount": 2295,
-          "title": "Athlete Development with Talent Scotland",
-          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/11/20261122_095010-cut-1024x737.jpg"
         }
       ]
     },
@@ -771,6 +751,16 @@
       "feedUrl": "https://niorienteering.org.uk/feed",
       "siteUrl": "https://www.niorienteering.org.uk/",
       "articles": [
+        {
+          "id": "https://www.niorienteering.org.uk/?p=7975",
+          "author": "NIOA Secretary",
+          "description": "Wishing all members of NI Orienteering a very Happy Christmas and a wonderful New Year ahead. With 5 NI Championship events, 7 Colour Series events, 4 Urban League events, plus a Senior Home International weekend, 2026 has been another great year for NI Orienteering. NI...\nThe post Happy Christmas to all NI Orienteering members appeared first on NI Orienteering Association.",
+          "link": "https://www.niorienteering.org.uk/happy-christmas-to-all-ni-orienteering-members/",
+          "publishedOn": "2026-12-24T20:04:53.000Z",
+          "wordCount": 4441,
+          "title": "Happy Christmas to all NI Orienteering members",
+          "imageUrl": "https://www.niorienteering.org.uk/wp-content/uploads/2026/12/Christmas-Tree.jpg"
+        },
         {
           "id": "https://www.niorienteering.org.uk/?p=7963",
           "author": "NIOA Secretary",

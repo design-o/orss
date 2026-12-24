@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-24T12:54:54.509Z</updated>
+    <updated>2026-12-24T22:17:25.176Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Happy Christmas to all NI Orienteering members]]></title>
+        <id>https://www.niorienteering.org.uk/?p=7975</id>
+        <link href="https://www.niorienteering.org.uk/happy-christmas-to-all-ni-orienteering-members/"/>
+        <updated>2026-12-24T20:04:53.000Z</updated>
+        <summary type="html"><![CDATA[Wishing all members of NI Orienteering a very Happy Christmas and a wonderful New Year ahead. With 5 NI Championship events, 7 Colour Series events, 4 Urban League events, plus a Senior Home International weekend, 2026 has been another great year for NI Orienteering. NI...
+The post Happy Christmas to all NI Orienteering members appeared first on NI Orienteering Association.]]></summary>
+        <author>
+            <name>NIOA Secretary</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Bendigo Park Street Series in January]]></title>
         <id>https://www.vicorienteering.asn.au/?p=16126</id>
@@ -624,26 +635,6 @@ The post Leaning to Larne appeared first on NI Orienteering Association.]]></sum
         <summary type="html"><![CDATA[It is with great sadness that Orienteering Ireland has learned of the death of Ted Russell, former chairperson of the Irish Orienteering Association (IOA). Ted was a well known orienteer in the 1980s and an active member of Eastern Command Orienteers (ECO). We would like to extend our deepest sympathy to Ted’s family and friends. […]]]></summary>
         <author>
             <name>Deirdre</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Athlete Development with Talent Scotland]]></title>
-        <id>https://www.scottish-orienteering.org/?p=58370</id>
-        <link href="https://www.scottish-orienteering.org/news/athlete-development-with-talent-scotland/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=athlete-development-with-talent-scotland"/>
-        <updated>2026-11-25T08:50:27.000Z</updated>
-        <summary type="html"><![CDATA[Last weekend Talent Scotland athletes gathered in Edinburgh for their annual Planning and Sports Science Camp. This was an opportunity […]]]></summary>
-        <author>
-            <name>judybell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Download November 2026]]></title>
-        <id>https://www.orienteering.ie/?p=23409</id>
-        <link href="https://www.orienteering.ie/the-download-november-2026/"/>
-        <updated>2026-11-24T15:10:06.000Z</updated>
-        <summary type="html"><![CDATA[Check out the latest edition of The Download is now available for you to read. Find out what has been happening in orienteering across Ireland here!]]></summary>
-        <author>
-            <name>Operations Manager</name>
         </author>
     </entry>
     <entry>
