@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-25T22:15:50.897Z</updated>
+    <updated>2026-12-26T03:40:17.539Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -615,26 +615,6 @@ The post Leaning to Larne appeared first on NI Orienteering Association.]]></sum
         <summary type="html"><![CDATA[South London Orienteers welcome you to their Regional Event at Wotton & Pasture Woods North which is a mixed forest and sprint event using two [...]]]></summary>
         <author>
             <name>Dan Collins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Forth Valley Orienteers: Training and Newcomer Outreach]]></title>
-        <id>https://www.scottish-orienteering.org/?p=58380</id>
-        <link href="https://www.scottish-orienteering.org/news/forth-valley-orienteers-training-and-newcomer-outreach/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=forth-valley-orienteers-training-and-newcomer-outreach"/>
-        <updated>2026-11-26T15:23:14.000Z</updated>
-        <summary type="html"><![CDATA[Forth Valley Orienteers (FVO)  is one of the larger clubs in Scotland with over 300 members. Central to the club […]]]></summary>
-        <author>
-            <name>heidi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ted Russell RIP]]></title>
-        <id>https://www.orienteering.ie/?p=23459</id>
-        <link href="https://www.orienteering.ie/ted-russell-rip/"/>
-        <updated>2026-11-26T11:51:05.000Z</updated>
-        <summary type="html"><![CDATA[It is with great sadness that Orienteering Ireland has learned of the death of Ted Russell, former chairperson of the Irish Orienteering Association (IOA). Ted was a well known orienteer in the 1980s and an active member of Eastern Command Orienteers (ECO). We would like to extend our deepest sympathy to Ted’s family and friends. […]]]></summary>
-        <author>
-            <name>Deirdre</name>
         </author>
     </entry>
     <entry>
