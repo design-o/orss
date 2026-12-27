@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-27T12:16:02.853Z</updated>
+    <updated>2026-12-27T21:39:40.405Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[2027 Scottish Orienteering Fixtures – Diaries at the ready?]]></title>
+        <id>https://www.scottish-orienteering.org/?p=58583</id>
+        <link href="https://www.scottish-orienteering.org/news/2027-scottish-orienteering-fixtures-diaries-at-the-ready/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=2027-scottish-orienteering-fixtures-diaries-at-the-ready"/>
+        <updated>2026-12-27T18:04:30.000Z</updated>
+        <summary type="html"><![CDATA[The fixtures calendar for 2027 has been finalised and we are very grateful for all those clubs who have volunteered […]]]></summary>
+        <author>
+            <name>nikkihoward</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Happy Christmas to all NI Orienteering members]]></title>
         <id>https://www.niorienteering.org.uk/?p=7975</id>
@@ -594,17 +604,6 @@ The post Yearn for Larne appeared first on NI Orienteering Association.]]></summ
         <updated>2026-11-29T05:40:23.000Z</updated>
         <author>
             <name>Debbie Dodd</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Leaning to Larne]]></title>
-        <id>https://www.niorienteering.org.uk/?p=7863</id>
-        <link href="https://www.niorienteering.org.uk/leaning-to-larne/"/>
-        <updated>2026-11-28T00:35:36.000Z</updated>
-        <summary type="html"><![CDATA[Entries are open for the final NI Urban race of 2026 at Larne on Saturday 5 December. Come and experience urban racing on a map you’ve never run on before. All the details are on the event page on the LVO website, with entries at...
-The post Leaning to Larne appeared first on NI Orienteering Association.]]></summary>
-        <author>
-            <name>NIOA Secretary</name>
         </author>
     </entry>
     <entry>

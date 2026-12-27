@@ -625,6 +625,16 @@
       "siteUrl": "https://www.scottish-orienteering.org",
       "articles": [
         {
+          "id": "https://www.scottish-orienteering.org/?p=58583",
+          "author": "nikkihoward",
+          "description": "The fixtures calendar for 2027 has been finalised and we are very grateful for all those clubs who have volunteered […]",
+          "link": "https://www.scottish-orienteering.org/news/2027-scottish-orienteering-fixtures-diaries-at-the-ready/?utm_source=rss&utm_medium=rss&utm_campaign=2027-scottish-orienteering-fixtures-diaries-at-the-ready",
+          "publishedOn": "2026-12-27T18:04:30.000Z",
+          "wordCount": 2351,
+          "title": "2027 Scottish Orienteering Fixtures – Diaries at the ready?",
+          "imageUrl": "https://www.scottish-orienteering.org/wp-content/uploads/2026/12/Copy-of-Your-paragraph-text-1024x1024.png"
+        },
+        {
           "id": "https://www.scottish-orienteering.org/?p=58568",
           "author": "nikkihoward",
           "description": "With the help of the sportscotland Club Support Scheme CLYDE (Clydeside Orienteers) are seeking an energetic, self-motivated Club Development Officer […]",
@@ -769,16 +779,6 @@
           "publishedOn": "2026-11-30T16:56:25.000Z",
           "wordCount": 4343,
           "title": "Yearn for Larne",
-          "imageUrl": "https://www.niorienteering.org.uk/wp-content/uploads/2026/11/Larne-Urban.jpg"
-        },
-        {
-          "id": "https://www.niorienteering.org.uk/?p=7863",
-          "author": "NIOA Secretary",
-          "description": "Entries are open for the final NI Urban race of 2026 at Larne on Saturday 5 December. Come and experience urban racing on a map you’ve never run on before. All the details are on the event page on the LVO website, with entries at...\nThe post Leaning to Larne appeared first on NI Orienteering Association.",
-          "link": "https://www.niorienteering.org.uk/leaning-to-larne/",
-          "publishedOn": "2026-11-28T00:35:36.000Z",
-          "wordCount": 4338,
-          "title": "Leaning to Larne",
           "imageUrl": "https://www.niorienteering.org.uk/wp-content/uploads/2026/11/Larne-Urban.jpg"
         }
       ]
