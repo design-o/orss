@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-28T14:59:41.399Z</updated>
+    <updated>2026-12-29T01:20:23.217Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -595,15 +595,6 @@ The post Yearn for Larne appeared first on NI Orienteering Association.]]></summ
         <summary type="html"><![CDATA[Enter here. Please note this is a closed event for SLOW members only. If you’re not yet a member, do join! A great chance to [...]]]></summary>
         <author>
             <name>Matthias Mahr</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Twilight Summer Sprints in Macedon Ranges, Wednesday Evenings in December]]></title>
-        <id>https://www.vicorienteering.asn.au/?p=16059</id>
-        <link href="https://www.vicorienteering.asn.au/twilight-summer-sprints-in-macedon-ranges-wednesday-evenings-from-november-11/"/>
-        <updated>2026-11-29T05:40:23.000Z</updated>
-        <author>
-            <name>Debbie Dodd</name>
         </author>
     </entry>
     <entry>
