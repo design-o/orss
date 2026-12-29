@@ -312,16 +312,6 @@
           "wordCount": 2535,
           "title": "Fulham Street-O, Tuesday 12th January",
           "imageUrl": "https://slow.org.uk/wordpress/wp-content/uploads/files/Street-O_clue_examples.png"
-        },
-        {
-          "id": "https://slow.org.uk/?p=26213",
-          "author": "Matthias Mahr",
-          "description": "Enter here. Please note this is a closed event for SLOW members only. If you’re not yet a member, do join! A great chance to [...]",
-          "link": "https://slow.org.uk/uncategorized/slow-club-championships/",
-          "publishedOn": "2026-11-29T15:58:52.000Z",
-          "wordCount": 1983,
-          "title": "SLOW Club Championships",
-          "imageUrl": "https://slow.org.uk/wordpress/wp-content/uploads/clubnews-racereports/club-champs/files/20221210_ClubChampsPhoto.jpg"
         }
       ]
     },
@@ -330,6 +320,16 @@
       "feedUrl": "https://www.orienteering.org.nz/feed",
       "siteUrl": "https://www.orienteering.org.nz",
       "articles": [
+        {
+          "id": "https://www.orienteering.org.nz/?post_type=news&p=67139",
+          "author": "Callum Wishart",
+          "description": "Version 1 – Preliminary sprint location published\nNISS Orienteering Championships 2028 | Embargo Notice first appeared on Orienteering New Zealand.",
+          "link": "https://www.orienteering.org.nz/news/niss-orienteering-championships-2028-embargo-notice/",
+          "publishedOn": "2026-12-29T02:00:43.000Z",
+          "wordCount": 2190,
+          "title": "NISS Orienteering Championships 2028 | Embargo Notice",
+          "imageUrl": "https://www.orienteering.org.nz/wp-content/uploads/2026/12/auckland-city-view_122035-1279.avif"
+        },
         {
           "id": "https://www.orienteering.org.nz/?post_type=news&p=67133",
           "author": "Christo Peters",

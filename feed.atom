@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-29T01:20:23.217Z</updated>
+    <updated>2026-12-29T14:07:45.956Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[NISS Orienteering Championships 2028 | Embargo Notice]]></title>
+        <id>https://www.orienteering.org.nz/?post_type=news&amp;p=67139</id>
+        <link href="https://www.orienteering.org.nz/news/niss-orienteering-championships-2028-embargo-notice/"/>
+        <updated>2026-12-29T02:00:43.000Z</updated>
+        <summary type="html"><![CDATA[Version 1 – Preliminary sprint location published
+NISS Orienteering Championships 2028 | Embargo Notice first appeared on Orienteering New Zealand.]]></summary>
+        <author>
+            <name>Callum Wishart</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2027 Scottish Orienteering Fixtures – Diaries at the ready?]]></title>
         <id>https://www.scottish-orienteering.org/?p=58583</id>
@@ -585,16 +596,6 @@ The post Yearn for Larne appeared first on NI Orienteering Association.]]></summ
         <summary type="html"><![CDATA[Our 2027 schedule is now posted, and it’s stacked! We’re excited to announce a great event schedule for 2027. I want to begin by announcing our first ever multi-sport adventure race – the Maple Highlands Adventure Challenge – featuring biking, paddling, trekking, and orienteering through Lake and Geauga Counties. The event will take place on […]]]></summary>
         <author>
             <name>Northeast Ohio Orienteering Club</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SLOW Club Championships]]></title>
-        <id>https://slow.org.uk/?p=26213</id>
-        <link href="https://slow.org.uk/uncategorized/slow-club-championships/"/>
-        <updated>2026-11-29T15:58:52.000Z</updated>
-        <summary type="html"><![CDATA[Enter here. Please note this is a closed event for SLOW members only. If you’re not yet a member, do join! A great chance to [...]]]></summary>
-        <author>
-            <name>Matthias Mahr</name>
         </author>
     </entry>
     <entry>
