@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-30T23:02:49.602Z</updated>
+    <updated>2026-12-31T04:07:22.428Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -527,16 +527,6 @@ The post The Australian Orienteer: Summer (December) Edition Now Online first ap
 Park Street Update, December 8-14 first appeared on Orienteering Victoria.]]></summary>
         <author>
             <name>Debbie Dodd</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Scottish Student Championships Report]]></title>
-        <id>https://www.scottish-orienteering.org/?p=58415</id>
-        <link href="https://www.scottish-orienteering.org/news/scottish-student-championships-report/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=scottish-student-championships-report"/>
-        <updated>2026-12-01T12:42:25.000Z</updated>
-        <summary type="html"><![CDATA[Edinburgh University Orienteering Club are the Scottish Student Champions once again after scoring maximum points in Stirling this weekend. The […]]]></summary>
-        <author>
-            <name>hollystodgell</name>
         </author>
     </entry>
     <entry>
