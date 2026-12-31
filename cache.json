@@ -200,6 +200,16 @@
       "siteUrl": "https://www.vicorienteering.asn.au",
       "articles": [
         {
+          "id": "https://www.vicorienteering.asn.au/?p=13391",
+          "author": "Debbie Dodd",
+          "description": "Find out what's coming up at Park Street Summer Series this week.  Please note the event on Tuesday Dec 29 at Princes Park has been CANCELLED - it's too hot!\nPark Street Update, December 29-January 3 first appeared on Orienteering Victoria.",
+          "link": "https://www.vicorienteering.asn.au/parkstreet-update/",
+          "publishedOn": "2026-12-20T23:41:54.000Z",
+          "wordCount": 1104,
+          "title": "Park Street Update, December 29-January 3",
+          "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
+        },
+        {
           "id": "https://www.vicorienteering.asn.au/?p=16126",
           "author": "Debbie Dodd",
           "description": "",
@@ -227,16 +237,6 @@
           "publishedOn": "2026-12-08T04:04:49.000Z",
           "wordCount": 989,
           "title": "Put a Sportident In Your Stocking",
-          "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
-        },
-        {
-          "id": "https://www.vicorienteering.asn.au/?p=16100",
-          "author": "Debbie Dodd",
-          "description": "",
-          "link": "https://www.vicorienteering.asn.au/orienteering-victoria-2027-calendar/",
-          "publishedOn": "2026-12-02T04:54:09.000Z",
-          "wordCount": 1040,
-          "title": "Orienteering Victoria 2027 Calendar",
           "imageUrl": "https://www.vicorienteering.asn.au/wp-content/uploads/slider-take-3.jpg"
         }
       ]

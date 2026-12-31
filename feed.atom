@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-31T13:36:46.450Z</updated>
+    <updated>2026-12-31T22:54:45.713Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -36,6 +36,17 @@ NISS Orienteering Championships 2028 | Embargo Notice first appeared on Orientee
 The post Happy Christmas to all NI Orienteering members appeared first on NI Orienteering Association.]]></summary>
         <author>
             <name>NIOA Secretary</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Park Street Update, December 29-January 3]]></title>
+        <id>https://www.vicorienteering.asn.au/?p=13391</id>
+        <link href="https://www.vicorienteering.asn.au/parkstreet-update/"/>
+        <updated>2026-12-20T23:41:54.000Z</updated>
+        <summary type="html"><![CDATA[Find out what's coming up at Park Street Summer Series this week.  Please note the event on Tuesday Dec 29 at Princes Park has been CANCELLED - it's too hot!
+Park Street Update, December 29-January 3 first appeared on Orienteering Victoria.]]></summary>
+        <author>
+            <name>Debbie Dodd</name>
         </author>
     </entry>
     <entry>
@@ -507,15 +518,6 @@ The post The Australian Orienteer: Summer (December) Edition Now Online first ap
         <summary type="html"><![CDATA[The future seems bright when we see the fantastic work of our young orienteers. Congratulations to Calum Robertson from ESOC […]]]></summary>
         <author>
             <name>judybell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Orienteering Victoria 2027 Calendar]]></title>
-        <id>https://www.vicorienteering.asn.au/?p=16100</id>
-        <link href="https://www.vicorienteering.asn.au/orienteering-victoria-2027-calendar/"/>
-        <updated>2026-12-02T04:54:09.000Z</updated>
-        <author>
-            <name>Debbie Dodd</name>
         </author>
     </entry>
     <entry>
