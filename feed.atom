@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://design-o.github.io/orss/index.html</id>
     <title>osmos::feed</title>
-    <updated>2027-01-01T14:04:26.693Z</updated>
+    <updated>2027-01-01T22:58:16.827Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://design-o.github.io/orss/index.html"/>
     <link rel="self" href="https://design-o.github.io/orss/feed.atom"/>
@@ -486,28 +486,6 @@ Put a Sportident In Your Stocking first appeared on Orienteering Victoria.]]></s
         <summary type="html"><![CDATA[Get ready to navigate and race your way around UCC and Cork City! Join us for a fantastic weekend of urban orienteering, featuring the Irish Open Sprint Championships, a fun Retro Event and an Urban Race. Cork | 25–26 September 2027 Enter through SI Entries here Event info will be updated through our website here. […]]]></summary>
         <author>
             <name>Operations Manager</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[National MTBO Team Coach Position]]></title>
-        <id>https://orienteering.asn.au/?p=17510</id>
-        <link href="https://orienteering.asn.au/national-mtbo-team-coach-position/"/>
-        <updated>2026-12-03T03:16:19.000Z</updated>
-        <summary type="html"><![CDATA[Orienteering Australia is seeking to fill the new role of National MTBO Team Coach for 2027, involving attendance at WMTBOC 2027 from 10-16 June in Latvia.
-The post National MTBO Team Coach Position first appeared on Orienteering Australia.]]></summary>
-        <author>
-            <name>Elizabeth L</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Australian Orienteer: Summer (December) Edition Now Online]]></title>
-        <id>https://orienteering.asn.au/?p=17504</id>
-        <link href="https://orienteering.asn.au/the-australian-orienteer-summer-december-edition-now-online/"/>
-        <updated>2026-12-03T02:42:12.000Z</updated>
-        <summary type="html"><![CDATA[The Summer Edition of The Australian Orienteer is now online.
-The post The Australian Orienteer: Summer (December) Edition Now Online first appeared on Orienteering Australia.]]></summary>
-        <author>
-            <name>Elizabeth L</name>
         </author>
     </entry>
     <entry>
